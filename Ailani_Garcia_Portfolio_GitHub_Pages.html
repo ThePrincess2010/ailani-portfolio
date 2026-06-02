@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ailani Arielle García | Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+--pink:#ff66b3;
+--light:#fff4fa;
+--dark:#6a3a5d;
+}
+*{margin:0;padding:0;box-sizing:border-box;scroll-behavior:smooth;}
+body{
+font-family:Poppins,sans-serif;
+background:linear-gradient(180deg,#fff7fc,#ffe9f5);
+color:var(--dark);
+overflow-x:hidden;
+}
+nav{
+position:fixed;top:0;width:100%;z-index:1000;
+display:flex;justify-content:center;gap:24px;
+padding:16px;background:rgba(255,255,255,.9);
+backdrop-filter:blur(10px);
+}
+nav a{text-decoration:none;color:var(--pink);font-weight:600}
+nav a:hover{transform:translateY(-2px)}
+section{min-height:100vh;padding:110px 10% 70px}
+.hero{display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center}
+.hero h1{
+font-family:"Great Vibes",cursive;
+font-size:6rem;color:var(--pink);
+animation:float 3s infinite ease-in-out;
+}
+.card{
+background:white;border-radius:24px;padding:28px;
+box-shadow:0 10px 30px rgba(255,102,179,.15);
+margin-top:20px;
+}
+h2.section{font-size:3rem;color:var(--pink);text-align:center;margin-bottom:30px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:24px}
+.fact,.project,.photo{
+background:white;border-radius:20px;padding:20px;
+box-shadow:0 8px 20px rgba(255,102,179,.12);
+}
+.photo{height:220px;display:flex;align-items:center;justify-content:center;font-size:4rem}
+.timeline{border-left:4px solid var(--pink);padding-left:20px;margin:15px 0}
+.badge{display:inline-block;background:#ffd5ea;padding:8px 14px;border-radius:999px;margin:4px;font-weight:600}
+footer{text-align:center;padding:50px;background:#ffc5e1}
+.sparkle{
+position:fixed;font-size:22px;opacity:.4;animation:rise 10s linear infinite
+}
+.s1{left:10%}.s2{left:35%;animation-delay:3s}.s3{left:70%;animation-delay:5s}.s4{left:90%;animation-delay:7s}
+@keyframes float{50%{transform:translateY(-12px)}}
+@keyframes rise{from{top:110%}to{top:-10%}}
+@media(max-width:768px){.hero h1{font-size:4rem}}
+</style>
+</head>
+<body>
+
+<div class="sparkle s1">✨</div>
+<div class="sparkle s2">🌸</div>
+<div class="sparkle s3">🎀</div>
+<div class="sparkle s4">💖</div>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#resume">Resume</a>
+<a href="#photos">Photos</a>
+<a href="#coding">Coding Portfolio</a>
+</nav>
+
+<section id="home" class="hero">
+<h1>Ailani Arielle García</h1>
+<h3>Student • Athlete • Leader • Future Dermatologist</h3>
+<div class="card" style="max-width:850px">
+<p>
+Hi! I'm Ailani Arielle García. I'm a dedicated student-athlete who loves learning,
+leadership, service, and personal growth. I have participated in JV and Varsity Basketball,
+JV Volleyball, the C5 Leadership Program, community service initiatives, and academic honor programs.
+My dream is to become a dermatologist and one day own my own dermatology practice.
+</p>
+</div>
+</section>
+
+<section id="about">
+<h2 class="section">About Me 🌸</h2>
+<div class="grid">
+<div class="card">
+<h3>My Story</h3>
+<p>
+I strive to challenge myself academically, athletically, and personally. Whether I'm on the basketball court,
+serving my community, traveling, or developing new skills, I am always looking for opportunities to grow.
+</p>
+</div>
+
+<div class="card">
+<h3>Fun Facts 💕</h3>
+<p>💗 Favorite color: Pink</p>
+<p>🩺 Future dermatologist</p>
+<p>🇵🇷 Puerto Rican</p>
+<p>🎸 I play the ukulele</p>
+<p>✈️ I love traveling</p>
+<p>🐶 I love dogs</p>
+<p>🍜 I enjoy trying new foods</p>
+<p>🎢 I love rollercoasters</p>
+</div>
+</div>
+</section>
+
+<section id="resume">
+<h2 class="section">Resume 📄</h2>
+
+<div class="timeline">
+<h3>Academics</h3>
+<p>Maintained high grades and Honor Roll throughout school. Selected for Hispanic Honor Society.</p>
+</div>
+
+<div class="timeline">
+<h3>Athletics</h3>
+<p>JV Basketball • Varsity Basketball • JV Volleyball</p>
+<p>Known for strong three-point shooting.</p>
+</div>
+
+<div class="timeline">
+<h3>C5 Leadership Program</h3>
+<p>
+Teacher-nominated and accepted into the five-year C5 leadership program.
+Completed 40 hours of community service annually, attended leadership camps,
+participated in a week-long Idaho wilderness trek, and college exploration experiences.
+</p>
+</div>
+
+<div class="timeline">
+<h3>Work Experience</h3>
+<p>
+Employee for a jewelry company. Responsibilities include inventory management,
+assisting with sales at pop-up events, customer interaction, and content creation.
+</p>
+</div>
+
+<div class="card">
+<h3>Skills</h3>
+<span class="badge">Leadership</span>
+<span class="badge">Public Speaking</span>
+<span class="badge">Community Service</span>
+<span class="badge">Content Creation</span>
+<span class="badge">Sales</span>
+<span class="badge">Teamwork</span>
+<span class="badge">Organization</span>
+<span class="badge">Basketball</span>
+<span class="badge">Volleyball</span>
+</div>
+</section>
+
+<section id="photos">
+<h2 class="section">Photos 📸</h2>
+<div class="grid">
+<div class="photo">🏀</div>
+<div class="photo">🏐</div>
+<div class="photo">✈️</div>
+<div class="photo">🌲</div>
+<div class="photo">🎓</div>
+<div class="photo">💕</div>
+</div>
+<div class="card">
+Replace these placeholders with your own photos from sports, C5 events, community service, travel, and achievements.
+</div>
+</section>
+
+<section id="coding">
+<h2 class="section">Coding Portfolio 💻</h2>
+<div class="grid">
+<div class="project">
+<h3>Project 1</h3>
+<p>Add your first coding project here.</p>
+</div>
+<div class="project">
+<h3>Project 2</h3>
+<p>Add another project with screenshots, descriptions, and GitHub links.</p>
+</div>
+<div class="project">
+<h3>Future Project Ideas</h3>
+<p>Health, skincare, or dermatology-focused applications and websites.</p>
+</div>
+</div>
+</section>
+
+<footer>
+<h2 style="font-family:'Great Vibes',cursive;font-size:3rem">Ailani Arielle García</h2>
+<p>Future Dermatologist • Student Leader • Athlete</p>
+</footer>
+
+</body>
+</html>
